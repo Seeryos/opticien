@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison d'Optique — Artisans Lunetiers & Optométrie de Précision</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Découvrez Maison d'Optique, cabinet d'opticiens créateurs haut de gamme. Lunettes sur-mesure faites main, examens de la vue haute précision et collections exclusives.">
+  <meta name="keywords"
+    content="opticien de luxe, lunettes sur mesure, optométriste Paris, lunettes de créateur, examen de la vue, lunetier artisan">
+  <meta name="author" content="Maison d'Optique">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Maison d'Optique — Artisans Lunetiers d'Exception">
+  <meta property="og:description"
+    content="Sublimez votre regard avec nos créations sur-mesure et profitez de l'expertise de nos opticiens diplômés.">
+  <meta property="og:image" content="assets/boutique_interior.png">
+
+  <!-- Preconnect Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Header Section -->
+  <header id="main-header">
+    <div class="container">
+      <a href="#hero" class="logo" id="header-logo-link">
+        MAISON D'OPTIQUE <span>Artisans</span>
+      </a>
+
+      <!-- Hamburger Menu Toggle (Mobile) -->
+      <button class="menu-toggle" id="mobile-menu-toggle" aria-label="Ouvrir le menu de navigation"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <nav id="navigation-menu">
+        <ul>
+          <li><a href="#expertise" id="nav-link-expertise">Expertise</a></li>
+          <li><a href="#collections" id="nav-link-collections">Collections</a></li>
+          <li><a href="#equipe" id="nav-link-equipe">L'Atelier</a></li>
+          <li><a href="#contact" id="nav-link-contact">Contact</a></li>
+        </ul>
+        <a href="#booking" class="cta-nav" id="nav-btn-booking">Prendre RDV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section with Parallax Background -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-wrapper">
+        <img class="hero-bg" src="assets/boutique_interior.png"
+          alt="Intérieur luxueux du cabinet Maison d'Optique avec étagères en bois et éclairage chaleureux"
+          fetchpriority="high">
+      </div>
+      <div class="hero-overlay"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <p class="subtitle">Maison d'Optique — Depuis 1978</p>
+          <h1 class="hero-title">L'art de la vision, la précision du style.</h1>
+          <p class="hero-description">Façonner votre regard avec des montures d'exception dessinées sur-mesure et des
+            bilans visuels d'une rigueur clinique absolue.</p>
+          <div class="hero-buttons">
+            <a href="#booking" class="btn btn-primary" id="hero-cta-booking">Prendre Rendez-vous</a>
+            <a href="#collections" class="btn btn-secondary" id="hero-cta-collections">Découvrir la Galerie</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Expertise & Services -->
+    <section class="reveal-on-scroll" id="expertise">
+      <div class="container">
+        <p class="subtitle" style="text-align: center;">Notre Savoir-Faire</p>
+        <h2>Une Approche Haute Couture de l'Optique</h2>
+
+        <div class="expertise-grid">
+          <!-- Card 1: Sur-mesure -->
+          <article class="expertise-card" id="card-service-custom">
+            <div class="expertise-icon">
+              <!-- Inline SVG Pencil/Ruler Icon -->
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h9" />
+                <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" />
+              </svg>
+            </div>
+            <h3>Lunettes Sur-Mesure</h3>
+            <p>Chaque visage est unique. Nos artisans lunetiers étudient votre morphologie et vos traits pour dessiner,
+              sculpter et ajuster à la main une monture exclusive en acétate naturel ou en corne.</p>
+          </article>
+
+          <!-- Card 2: Clinique -->
+          <article class="expertise-card" id="card-service-precision">
+            <div class="expertise-icon">
+              <!-- Inline SVG Eye Icon -->
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </div>
+            <h3>Optométrie de Pointe</h3>
+            <p>Nous combinons expertise clinique et technologies d'examen de dernière génération. Nos bilans visuels
+              méticuleux garantissent une correction ultra-personnalisée pour un confort oculaire sans compromis.</p>
+          </article>
+
+          <!-- Card 3: Créateurs -->
+          <article class="expertise-card" id="card-service-designers">
+            <div class="expertise-icon">
+              <!-- Inline SVG Glasses Icon -->
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="15" r="3" />
+                <circle cx="18" cy="15" r="3" />
+                <path d="M14 15a2 2 0 0 0-4 0" />
+                <path d="M2.5 13 5 7c.7-1.3 2.1-2 3.5-2h7c1.4 0 2.8.7 3.5 2l2.5 6" />
+              </svg>
+            </div>
+            <h3>Collections Créateurs</h3>
+            <p>Une sélection internationale de montures d'art issues des ateliers des designers les plus audacieux. Des
+              éditions limitées alliant métaux de haute technologie et designs d'avant-garde.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Collections Gallery -->
+    <section class="reveal-on-scroll" id="collections">
+      <div class="container">
+        <p class="subtitle" style="text-align: center;">La Sélection du Moment</p>
+        <h2>Nos Créations d'Exceptions</h2>
+
+        <!-- Tabs Filter -->
+        <div class="collection-tabs">
+          <button class="tab-btn active" data-filter="all" id="tab-btn-all">Toutes nos montures</button>
+          <button class="tab-btn" data-filter="tortoise" id="tab-btn-tortoise">Acétate d'Écaille</button>
+          <button class="tab-btn" data-filter="titanium" id="tab-btn-titanium">Titane Minimaliste</button>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="collection-grid">
+          <!-- Item 1: Tortoise -->
+          <article class="collection-item" data-category="tortoise" id="product-tortoiseshell">
+            <div class="item-img-wrapper">
+              <img class="item-img" src="assets/glasses_tortoiseshell.png"
+                alt="Lunettes haut de gamme en acétate motif écaille de tortue avec détails dorés" loading="lazy">
+            </div>
+            <div class="item-info">
+              <div>
+                <h3 class="item-name">Le Classique Écaille</h3>
+                <p class="item-type">Acétate poli & Charnières Or</p>
+              </div>
+              <span class="item-price">390 €</span>
+            </div>
+          </article>
+
+          <!-- Item 2: Titanium -->
+          <article class="collection-item" data-category="titanium" id="product-titanium">
+            <div class="item-img-wrapper">
+              <img class="item-img" src="assets/glasses_titanium.png"
+                alt="Lunettes rondes au design minimaliste en titane ultra léger coloris argent" loading="lazy">
+            </div>
+            <div class="item-info">
+              <div>
+                <h3 class="item-name">L'Épure Titanium</h3>
+                <p class="item-type">Titane Brossé Hypoallergénique</p>
+              </div>
+              <span class="item-price">450 €</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: The Team -->
+    <section class="reveal-on-scroll" id="equipe">
+      <div class="container">
+        <p class="subtitle" style="text-align: center;">Maison d'Optique</p>
+        <h2>Les Artisans de votre Regard</h2>
+
+        <div class="team-grid">
+          <!-- Member 1: Thomas -->
+          <article class="team-card" id="team-member-thomas">
+            <div class="team-img-container">
+              <img class="team-portrait" src="assets/thomas_portrait.png"
+                alt="Thomas Laurent, opticien visagiste souriant en blazer gris et lunettes en écaille" loading="lazy">
+            </div>
+            <div class="team-info">
+              <p class="team-role">Fondateur & Opticien Visagiste</p>
+              <h3 class="team-name">Thomas Laurent</h3>
+              <p class="team-bio">Passionné par la synergie entre esthétique et technologie de vision. Thomas étudie les
+                lignes de votre visage pour dénicher la monture qui révélera votre singularité.</p>
+            </div>
+          </article>
+
+          <!-- Member 2: Sophie -->
+          <article class="team-card" id="team-member-sophie">
+            <div class="team-img-container">
+              <img class="team-portrait" src="assets/sophie_portrait.png"
+                alt="Sophie Martin, optométriste de cabinet souriante en chemise bleue et lunettes dorées finies"
+                loading="lazy">
+            </div>
+            <div class="team-info">
+              <p class="team-role">Optométriste Clinicienne</p>
+              <h3 class="team-name">Sophie Martin</h3>
+              <p class="team-bio">Diplômée en optométrie et santé oculaire. Sophie réalise vos examens de réfraction et
+                bilans de fatigue visuelle avec une rigueur métrologique exceptionnelle.</p>
+            </div>
+          </article>
+
+          <!-- Member 3: Lucas -->
+          <article class="team-card" id="team-member-lucas">
+            <div class="team-img-container">
+              <img class="team-portrait" src="assets/lucas_portrait.png"
+                alt="Lucas Dubois, artisan lunetier façonnant des lunettes dans son atelier en bois" loading="lazy">
+            </div>
+            <div class="team-info">
+              <p class="team-role">Artisan Lunetier d'Art</p>
+              <h3 class="team-name">Lucas Dubois</h3>
+              <p class="team-bio">Formé au compagnonnage d'art lunetier. Lucas façonne vos montures sur-mesure à
+                l'établi, effectue les ajustements anatomiques et restaure vos pièces favorites.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Booking & Contact -->
+    <section class="reveal-on-scroll" id="booking">
+      <div class="container">
+        <p class="subtitle" style="text-align: center;">Planifier une Visite</p>
+        <h2>Votre Expérience Privée</h2>
+
+        <div class="booking-container">
+          <!-- Info Column -->
+          <div class="booking-info">
+            <h3>L'Atelier vous accueille sur rendez-vous</h3>
+            <p>Afin de vous offrir une écoute et des conseils d'une qualité optimale, chaque visite fait l'objet d'un
+              accompagnement privé d'une heure avec l'un de nos spécialistes.</p>
+
+            <div class="info-item">
+              <div class="info-item-icon">
+                <!-- Location icon -->
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div class="info-item-text">
+                <h4>Adresse</h4>
+                <p>18 Rue de la Paix, 75002 Paris</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-item-icon">
+                <!-- Phone icon -->
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <div class="info-item-text">
+                <h4>Contact Direct</h4>
+                <p>+33 (0)1 42 68 90 00 | contact@maisondoptique.fr</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-item-icon">
+                <!-- Clock icon -->
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+              </div>
+              <div class="info-item-text">
+                <h4>Horaires</h4>
+                <p>Du Mardi au Samedi : 10h00 — 19h30</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form Column -->
+          <form class="booking-form" id="consultation-booking-form" novalidate>
+            <div class="form-group">
+              <input type="text" id="form-name" class="form-input" placeholder=" " required minlength="2">
+              <label for="form-name" class="form-label">Nom Complet</label>
+            </div>
+
+            <div class="form-group">
+              <input type="email" id="form-email" class="form-input" placeholder=" " required>
+              <label for="form-email" class="form-label">Adresse E-mail</label>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <input type="date" id="form-date" class="form-input" placeholder=" " required>
+                <label for="form-date" class="form-label">Date Souhaitée</label>
+              </div>
+
+              <div class="form-group form-select-wrapper">
+                <select id="form-service" class="form-select" required>
+                  <option value="" disabled selected></option>
+                  <option value="visagisme">Conseil & Visagisme</option>
+                  <option value="examen">Examen Optométrique</option>
+                  <option value="surmesure">Création Sur-Mesure</option>
+                  <option value="ajustement">Ajustement & Réparation</option>
+                </select>
+                <label for="form-service" class="form-label">Type de Prestation</label>
+              </div>
+            </div>
+
+            <button type="submit" class="form-submit-btn" id="form-submit-booking">Confirmer la demande</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Success Toast Alert -->
+  <div class="toast" id="success-toast" role="alert" aria-live="polite">
+    <!-- Checkmark SVG -->
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4cd964" stroke-width="2" stroke-linecap="round"
+      stroke-linejoin="round">
+      <polyline points="20 6 9 17 4 12" />
+    </svg>
+    <div>
+      <p style="color: var(--text-primary); font-weight: 500; font-size: 0.95rem;">Demande Enregistrée</p>
+      <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 0.2rem;">Notre conseiller vous recontactera
+        sous 2 heures.</p>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="logo">MAISON D'OPTIQUE <span>Artisans</span></div>
+          <p>Maison d'Optique allie l'excellence de la santé visuelle clinique à l'esthétique raffinée de l'artisanat
+            d'art lunetier.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Suivez-nous sur Instagram"><svg width="18" height="18"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+              </svg></a>
+            <a href="#" class="social-link" aria-label="Suivez-nous sur Pinterest"><svg width="18" height="18"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path
+                  d="M8 22a9 9 0 0 1-2.18-8.67 9.8 9.8 0 0 1 6.81-6.81A9.8 9.8 0 0 1 22 12c0 2-.45 3.92-1.27 5.54A9 9 0 0 1 8 22Z" />
+                <path d="m9 12 2 2 4-4" />
+              </svg></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Prestations</h4>
+          <ul>
+            <li><a href="#expertise">Visagisme & Conseil</a></li>
+            <li><a href="#expertise">Optométrie Clinique</a></li>
+            <li><a href="#expertise">Atelier Sur-Mesure</a></li>
+            <li><a href="#expertise">Entretien & Réparations</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Cabinet</h4>
+          <ul>
+            <li><a href="#hero">Accueil</a></li>
+            <li><a href="#collections">La Galerie</a></li>
+            <li><a href="#equipe">L'Artisanat</a></li>
+            <li><a href="#contact">Prendre Rendez-vous</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-hours">
+          <h4>Horaires</h4>
+          <p>Mardi : <span>10h00 — 19h30</span></p>
+          <p>Mercredi : <span>10h00 — 19h30</span></p>
+          <p>Jeudi : <span>10h00 — 19h30</span></p>
+          <p>Vendredi : <span>10h00 — 19h30</span></p>
+          <p>Samedi : <span>10h00 — 19h30</span></p>
+
+          <div class="footer-map-preview" style="margin-top: 1.5rem;">
+            <div class="map-pin"></div>
+            <address>18 Rue de la Paix, Paris</address>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Maison d'Optique. Tous droits réservés.</p>
+        <p>Mentions Légales | Données Personnelles | Cookies</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+
+</html>
